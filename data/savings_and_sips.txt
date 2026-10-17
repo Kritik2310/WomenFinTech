@@ -1,0 +1,17 @@
+TITLE: Savings vs. Investing & The Power of SIPs
+
+1. SAVING VS. INVESTING
+- Saving: Setting aside money for short-term safety (Bank Account). Returns are low (~3-4%).
+- Investing: Making money grow over the long term (Mutual Funds, Stocks). Returns beat inflation (~10-12% equity avg).
+
+2. WHAT IS A SIP?
+- Definition: Systematic Investment Plan. It is a method of investing a fixed sum regularly (e.g., ₹500/month) in a mutual fund.
+- Benefits: You don't need a large lump sum to start. It instills financial discipline.
+
+3. RUPEE COST AVERAGING
+- How it works: When the market is down, your fixed amount buys MORE units. When the market is up, it buys FEWER units.
+- Result: Over time, the average cost of your investment lowers, protecting you from market volatility.
+
+4. POWER OF COMPOUNDING
+- Concept: You earn interest on your principal, and then interest on that interest.
+- Example: Investing ₹5,000/month for 10 years at 12% return = ~₹11.6 Lakhs. (Total invested: ₹6 Lakhs, Gain: ₹5.6 Lakhs).

@@ -1,0 +1,18 @@
+TITLE: Income Tax Basics (India Context)
+
+1. OLD VS. NEW REGIME
+- Old Regime: Higher tax rates, but allows many deductions (HRA, 80C, 80D). Good if you have significant investments/expenses.
+- New Regime: Lower tax rates, but no deductions allowed. Simpler for those who don't want to lock in money just to save tax.
+
+2. KEY DEDUCTIONS (OLD REGIME)
+- Section 80C: Deduction up to ₹1.5 Lakh. Includes PPF, ELSS Mutual Funds, EPF, and Life Insurance premiums.
+- Section 80D: Health insurance premiums for self and parents.
+- HRA (House Rent Allowance): Tax exemption on rent paid (subject to salary structure).
+
+3. IMPORTANT DATES
+- Financial Year (FY): April 1 to March 31.
+- Assessment Year (AY): The year following FY when you file your return.
+- July 31st: Typical deadline for filing Income Tax Returns (ITR) for individuals.
+
+4. TDS (TAX DEDUCTED AT SOURCE)
+This is tax cut by your employer or bank before you receive the money. If your total tax liability is lower than the TDS cut, you can claim a refund by filing ITR.
